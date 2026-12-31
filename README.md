@@ -28,6 +28,14 @@ Criei uma bancada virtual para transformar essa experiência em uma atividade ed
 - Estimular a resolução de problemas;
 - Aproximar conteúdos escolares de situações práticas.
 
+## 📸 Capturas de tela
+
+### Modos de jogo
+![Seleção de desafios e níveis](laboratorio-alquimico-modos.jpg)
+
+### Bancada virtual
+![Simulação de produção de sabonetes](laboratorio-alquimico-bancada.jpg)
+
 ## Tecnologias utilizadas
 
 - HTML5, CSS3 e JavaScript
